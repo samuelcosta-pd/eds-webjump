@@ -1,0 +1,83 @@
+{
+  "definitions": [
+    {
+      "title": "Vitrine de Produtos",
+      "id": "vitrine",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Vitrine",
+              "model": "vitrine",
+              "titulo": "Produtos em Destaque",
+              "endpoint": "https://dummyjson.com/products",
+              "limite": "8"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "vitrine",
+      "fields": [
+        {
+          "component": "multiselect",
+          "name": "classes",
+          "label": "Estilo",
+          "valueType": "string",
+          "description": "Escolha um estilo para a vitrine. Não escolher nada faz o bloco herdar o ambiente da seção.",
+          "options": [
+            {
+              "name": "Impacto — escuro e de alto contraste",
+              "value": "wj-r-impacto"
+            },
+            {
+              "name": "Lançamento — cor da marca",
+              "value": "wj-r-lancamento"
+            },
+            {
+              "name": "Institucional — claro e equilibrado",
+              "value": "wj-r-institucional"
+            },
+            {
+              "name": "Editorial — arejado e elegante",
+              "value": "wj-r-editorial"
+            },
+            {
+              "name": "Discreto — neutro e compacto",
+              "value": "wj-r-discreto"
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "titulo",
+          "label": "Título da Vitrine",
+          "valueType": "string",
+          "value": "Produtos em Destaque",
+          "description": "Título principal exibido no cabeçalho da vitrine"
+        },
+        {
+          "component": "text",
+          "name": "endpoint",
+          "label": "URL da API de Produtos",
+          "valueType": "string",
+          "value": "https://dummyjson.com/products",
+          "description": "URL base da API (o limite é configurado automaticamente pelo campo abaixo)"
+        },
+        {
+          "component": "text",
+          "name": "limite",
+          "label": "Limite de Produtos",
+          "valueType": "string",
+          "value": "8",
+          "description": "Quantidade de produtos a exibir (injeta automaticamente ?limit= na API)"
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

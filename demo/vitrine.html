@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vitrine de Produtos — Demonstração Smart Components</title>
+  <link rel="stylesheet" href="/styles/fonts.css">
+  <link rel="stylesheet" href="/styles/temas/wj-tema-bruma-cafe.css" id="tema">
+  <link rel="stylesheet" href="/styles/wj-variants.css">
+  <link rel="stylesheet" href="/blocks/vitrine/vitrine.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: var(--wj-fonte);
+      background: #f4efe9;
+      color: #231913;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      padding: 14px 24px;
+      background: #fff;
+      border-bottom: 1px solid #e7ded4;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 4%);
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: var(--wj-fonte-titulo);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--wj-marca);
+    }
+
+    header p {
+      margin: 0;
+      font-size: 13px;
+      color: #6e5f54;
+    }
+
+    .theme-buttons {
+      display: flex;
+      gap: 8px;
+    }
+
+    button {
+      padding: 6px 14px;
+      border: 1px solid #d4c7b8;
+      border-radius: 999px;
+      background: #fff;
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    button:hover {
+      border-color: #5c3a21;
+    }
+
+    button[aria-pressed="true"] {
+      background: #5c3a21;
+      color: #fff;
+      border-color: #5c3a21;
+    }
+
+    main {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .caso {
+      background: #fff;
+      border: 1px solid #e7ded4;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgb(50 30 15 / 4%);
+    }
+
+    .caso > figcaption {
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: ui-monospace, monospace;
+      color: #5c3a21;
+      background: #faf6f1;
+      border-bottom: 1px solid #e7ded4;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bruma Café — Vitrine Smart Component</h1>
+    <p>Tema visual:</p>
+    <div class="theme-buttons">
+      <button type="button" data-tema="/styles/temas/wj-tema-bruma-cafe.css" aria-pressed="true">Bruma Café</button>
+      <button type="button" data-tema="/styles/wj-tokens.css" aria-pressed="false">Padrão</button>
+      <button type="button" data-tema="/styles/temas/wj-tema-varejo.css" aria-pressed="false">Varejo</button>
+    </div>
+  </header>
+
+  <main id="casos">
+    <figure class="caso">
+      <figcaption>Cenário 1: Vitrine Padrão da Loja (Consumo dinâmico com limite automático de 8 produtos)</figcaption>
+      <div class="vitrine">
+        <div><div>Produtos em Destaque — Linha Especial</div></div>
+        <div><div>https://dummyjson.com/products</div></div>
+        <div><div>8</div></div>
+      </div>
+    </figure>
+
+    <figure class="caso">
+      <figcaption>Cenário 2: Vitrine Filtrada / Mercearia e Cafés (4 produtos)</figcaption>
+      <div class="vitrine">
+        <div><div>Seleção do Barista & Empório</div></div>
+        <div><div>https://dummyjson.com/products/category/groceries</div></div>
+        <div><div>4</div></div>
+      </div>
+    </figure>
+
+    <figure class="caso">
+      <figcaption>Cenário 3: Resiliência contra Falha de Rede (Simulação de indisponibilidade da API com retry)</figcaption>
+      <div class="vitrine">
+        <div><div>Edições Limitadas</div></div>
+        <div><div>https://dummyjson.com/invalid-endpoint-for-testing-fallback</div></div>
+        <div><div>4</div></div>
+      </div>
+    </figure>
+  </main>
+
+  <script type="module">
+    import decorarVitrine from '/blocks/vitrine/vitrine.js';
+
+    document.querySelectorAll('.vitrine').forEach(decorarVitrine);
+
+    // Seletor dinâmico de temas
+    const linkTema = document.getElementById('tema');
+    const botoes = document.querySelectorAll('header button');
+
+    botoes.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        linkTema.href = btn.dataset.tema;
+        botoes.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      });
+    });
+  </script>
+</body>
+</html>

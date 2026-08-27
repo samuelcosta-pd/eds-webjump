@@ -1,0 +1,77 @@
+/*
+ * Tema: Bruma Café
+ *
+ * Design Tokens da marca Bruma Café:
+ * - Paleta elegante inspirada em grãos de café, torra artesanal e crema
+ * - Cantos arredondados de 8px
+ * - Tipografia: Fraunces (títulos e destaques) e Inter (textos e UI)
+ */
+
+:root {
+  /* Marca: notas quentes de café torrado e acento caramelo */
+  --wj-marca: #5c3a21;
+  --wj-marca-forte: #3d2413;
+  --wj-marca-suave: #f6f0ea;
+  --wj-marca-tinta: #fff;
+
+  /* Papéis semânticos */
+  --wj-fundo: #fff;
+  --wj-fundo-alt: #faf6f1;
+  --wj-tinta: #231913;
+  --wj-tinta-suave: #6e5f54;
+  --wj-borda: #e7ded4;
+  --wj-foco: var(--wj-marca);
+
+  /* Tipografia: Fraunces para títulos artesanais e Inter para legibilidade */
+  --wj-fonte: inter, -apple-system, system-ui, sans-serif;
+  --wj-fonte-titulo: fraunces, georgia, serif;
+
+  --wj-t-xs: clamp(0.78rem, 0.76rem + 0.1vw, 0.83rem);
+  --wj-t-s: clamp(0.88rem, 0.85rem + 0.15vw, 0.95rem);
+  --wj-t-m: clamp(1rem, 0.96rem + 0.2vw, 1.13rem);
+  --wj-t-g: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --wj-t-xg: clamp(1.6rem, 1.35rem + 1.2vw, 2.25rem);
+  --wj-t-2xg: clamp(2rem, 1.5rem + 2.4vw, 3.25rem);
+  --wj-t-3xg: clamp(2.4rem, 1.6rem + 3.6vw, 4.5rem);
+
+  --wj-peso-normal: 400;
+  --wj-peso-medio: 500;
+  --wj-peso-forte: 700;
+  --wj-altura-titulo: 1.15;
+  --wj-altura-texto: 1.6;
+
+  --wj-e-1: 0.25rem;
+  --wj-e-2: 0.5rem;
+  --wj-e-3: 0.75rem;
+  --wj-e-4: 1rem;
+  --wj-e-5: 1.5rem;
+  --wj-e-6: 2rem;
+  --wj-e-7: 3rem;
+  --wj-e-8: 4.5rem;
+
+  --wj-bloco-py: var(--wj-e-7);
+  --wj-bloco-px: var(--wj-e-5);
+  --wj-gap: var(--wj-e-5);
+
+  /* Cantos arredondados de 8px */
+  --wj-raio-s: 4px;
+  --wj-raio-m: 8px;
+  --wj-raio-g: 8px;
+  --wj-raio-total: 999px;
+
+  /* Sombras quentes e suaves */
+  --wj-sombra-s: 0 2px 6px rgb(50 30 15 / 6%);
+  --wj-sombra-m: 0 8px 24px rgb(50 30 15 / 9%);
+  --wj-sombra-g: 0 18px 44px rgb(50 30 15 / 14%);
+  --wj-sombra: none;
+
+  --wj-transicao: 180ms cubic-bezier(0.2, 0, 0.2, 1);
+  --wj-largura-max: 1200px;
+  --wj-medida: 62ch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --wj-transicao: 1ms;
+  }
+}

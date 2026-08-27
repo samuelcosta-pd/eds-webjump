@@ -1,0 +1,185 @@
+.vitrine {
+  padding: var(--wj-bloco-py) var(--wj-bloco-px);
+  text-align: center;
+}
+
+.vitrine > div {
+  max-width: var(--wj-largura-max);
+  margin: 0 auto;
+}
+
+.vitrine .external-products-header {
+  margin-bottom: var(--wj-e-6);
+}
+
+.vitrine h2 {
+  margin: 0;
+  font-family: var(--wj-fonte-titulo);
+  font-size: var(--wj-t-2xg);
+  font-weight: var(--wj-peso-forte);
+  line-height: var(--wj-altura-titulo);
+  color: var(--wj-tinta);
+}
+
+.vitrine .product-card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--wj-gap);
+  text-align: left;
+}
+
+.vitrine .product-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--wj-fundo);
+  border: 1px solid var(--wj-borda);
+  border-radius: var(--wj-raio-m);
+  box-shadow: var(--wj-sombra-s);
+  transition: transform var(--wj-transicao), box-shadow var(--wj-transicao);
+}
+
+.vitrine .product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--wj-sombra-m);
+}
+
+.vitrine .product-card-media {
+  aspect-ratio: 1 / 1;
+  background: var(--wj-fundo-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vitrine .product-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: var(--wj-e-3);
+  transition: transform var(--wj-transicao);
+}
+
+.vitrine .product-card:hover img {
+  transform: scale(1.04);
+}
+
+.vitrine .product-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--wj-e-4);
+  gap: var(--wj-e-3);
+}
+
+.vitrine h3 {
+  margin: 0;
+  font-family: var(--wj-fonte-titulo);
+  font-size: var(--wj-t-m);
+  font-weight: var(--wj-peso-medio);
+  line-height: 1.3;
+  color: var(--wj-tinta);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.vitrine .product-price-link-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--wj-e-2);
+  margin-top: auto;
+  padding-top: var(--wj-e-3);
+  border-top: 1px solid var(--wj-borda);
+}
+
+.vitrine .product-price {
+  font-size: var(--wj-t-g);
+  font-weight: var(--wj-peso-forte);
+  color: var(--wj-marca);
+}
+
+.vitrine .product-buy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--wj-e-1);
+  padding: var(--wj-e-2) var(--wj-e-4);
+  background: var(--wj-marca);
+  color: var(--wj-marca-tinta);
+  font-size: var(--wj-t-s);
+  font-weight: var(--wj-peso-medio);
+  text-decoration: none;
+  border-radius: var(--wj-raio-m);
+  transition: background-color var(--wj-transicao);
+}
+
+.vitrine .product-buy-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.vitrine .product-buy-btn:hover {
+  background: var(--wj-marca-forte);
+}
+
+.vitrine .external-products-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--wj-e-7) var(--wj-e-5);
+  background: var(--wj-fundo-alt);
+  border: 1px dashed var(--wj-borda);
+  border-radius: var(--wj-raio-m);
+}
+
+.vitrine .external-products-fallback p {
+  max-width: 48ch;
+  margin: 0 0 var(--wj-e-4);
+  color: var(--wj-tinta-suave);
+}
+
+.vitrine .vitrine-retry-btn {
+  padding: var(--wj-e-2) var(--wj-e-5);
+  background: var(--wj-fundo);
+  color: var(--wj-marca);
+  border: 1px solid var(--wj-marca);
+  border-radius: var(--wj-raio-m);
+  font: inherit;
+  font-size: var(--wj-t-s);
+  cursor: pointer;
+  transition: background var(--wj-transicao), color var(--wj-transicao);
+}
+
+.vitrine .vitrine-retry-btn:hover {
+  background: var(--wj-marca);
+  color: var(--wj-marca-tinta);
+}
+
+@keyframes wj-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.vitrine .skeleton-card {
+  pointer-events: none;
+}
+
+.vitrine .skeleton-media,
+.vitrine .skeleton-line,
+.vitrine .skeleton-btn {
+  background: linear-gradient(90deg, var(--wj-fundo-alt) 25%, var(--wj-borda) 50%, var(--wj-fundo-alt) 75%);
+  background-size: 200% 100%;
+  animation: wj-shimmer 1.5s infinite;
+}
+
+.vitrine .skeleton-line {
+  height: 16px;
+  border-radius: var(--wj-raio-s);
+}
+
+.vitrine .skeleton-btn {
+  width: 70px;
+  height: 32px;
+  border-radius: var(--wj-raio-m);
+}
