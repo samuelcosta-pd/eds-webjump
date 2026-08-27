@@ -24,12 +24,12 @@ Criação do bloco **Vitrine de Produtos** para exibir itens em destaque de form
 #### 📸 Evidências
 
 **Capturas de Tela:**
-* **Vitrine em carregamento:**
-  * Exibição inicial com skeleton cards para manter o layout estável enquanto os dados chegam.
 * **Vitrine com produtos:**
-  * Cards responsivos com imagem, preço e CTA de compra em destaque.
-* **Fallback em caso de erro:**
-  * Mensagem de indisponibilidade e botão de tentativa de recarga para manter a experiência amigável ao autor.
+  * <img width="2149" height="1099" alt="image" src="https://github.com/user-attachments/assets/3c82ffc0-6f09-4211-ae0f-684ab7eaa45a" />
+* **Vitrine com produtos responsivo:**
+  * <img width="788" height="640" alt="image" src="https://github.com/user-attachments/assets/183d2da6-0ffa-4f11-89ec-740bf4bb28fd" />
+* **Puxando +10 produtos**
+  * <img width="1458" height="2270" alt="image" src="https://github.com/user-attachments/assets/96346b36-d795-4832-8937-19fa75ba3156" />
 
 ### Ficha Café(extra com CF)
 
