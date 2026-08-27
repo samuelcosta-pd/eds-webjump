@@ -28,14 +28,16 @@ Criação do novo componente (bloco) **Social Links** para permitir que os autor
 
 **Capturas de Tela:**
 * **Modo Padrão (Apenas Ícones):**
-  * `[Cole sua screenshot aqui]`
+  * <img width="3313" height="1624" alt="image" src="https://github.com/user-attachments/assets/92b95bf0-4af2-47f6-b6d6-b1a3a86ddda9" />
+
 * **Modo Variante (Ícones e Texto):**
-  * `[Cole sua screenshot aqui]`
+  * <img width="3253" height="1529" alt="image" src="https://github.com/user-attachments/assets/6759181e-d468-4c3e-bb20-a1302fb56148" />
+
 * **Visão do Autor (Empty State no Universal Editor):**
-  * `[Cole sua screenshot aqui]`
+  * <img width="2908" height="3120" alt="image" src="https://github.com/user-attachments/assets/590447ec-7daf-4863-8dbd-c1a4368a0792" />
+  * <img width="4894" height="1621" alt="image" src="https://github.com/user-attachments/assets/7942efc4-4422-49be-8e99-a3c073f0c80c" />
 
-
-### Vitrine de produtos
+### Vitrine de produtos(próximo componente)
 
 ### Ficha Café(extra com CF)
 
